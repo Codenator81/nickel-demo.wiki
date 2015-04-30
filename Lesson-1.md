@@ -1,1 +1,0 @@
-<h3>First lesson : minimal server on nickel.rs</h3>
